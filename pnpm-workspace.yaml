@@ -1,7 +1,13 @@
+<<<<<<< HEAD
 packages:
   - .
+=======
+>>>>>>> ff8b18154b005eb6d0376a11ef6c9c1cbcc6440b
 allowBuilds:
   '@parcel/watcher': true
   unrs-resolver: true
   vue-demi: true
+<<<<<<< HEAD
 minimumReleaseAge: 0
+=======
+>>>>>>> ff8b18154b005eb6d0376a11ef6c9c1cbcc6440b
